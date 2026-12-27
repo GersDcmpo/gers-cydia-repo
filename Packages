@@ -1,0 +1,46 @@
+Package: com.gers.portableminimonitor
+Name: Portable Mini Monitor
+Version: 2.1
+Architecture: iphoneos-arm
+Description: Turns the iPad into a desk display with a stream deck and notifications, and a second screen for your computer.
+Maintainer: Gers
+Author: Gers
+Section: Utilities
+Depends: firmware (>= 8.0)
+Filename: ./debs/com.gers.portableminimonitor_2.1_iphoneos-arm.deb
+Size: 113254
+MD5sum: 0c463cc43aaadc6159118af3b7c9c45b
+SHA1: d24517b188e0f792337702bc7a0621b7197148e6
+SHA256: 470449960703228394eebfcb70a0caf697f31a7df80dd98c7140140c5cf83117
+
+Package: local.semester.tracker
+Name: Semester
+Description: Tracks subjects, syllabus progress, events and lists for each semester. Works offline.
+Maintainer: Semester
+Author: Semester
+Section: Productivity
+Depends: firmware (>= 8.0)
+Architecture: iphoneos-arm
+Version: 1.1.1
+Installed-Size: 164
+Filename: ./debs/local.semester.tracker_1.1.1_iphoneos-arm.deb
+Size: 35276
+MD5sum: 9a958f977de9e4e44deb3a9ebe4076f2
+SHA1: d1ef3b73ec0441b7d454c1fe7ce102709aadb9fa
+SHA256: fb2d14b34d414af17e93ecff93fd9c5867fed7e43515668f4eacfb9c7903a837
+
+Package: local.ipadremote
+Name: iPad Remote
+Description: Lets iPad Remote on your Mac or Windows computer show and control this iPad.
+Maintainer: iPad Remote
+Author: iPad Remote
+Section: Utilities
+Depends: firmware (>= 8.0)
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 176
+Filename: ./debs/local.ipadremote_1.0.0_iphoneos-arm.deb
+Size: 35230
+MD5sum: e18f1ab37dd9fceb235832b423f996d2
+SHA1: cfa553c5bcebb5b5758260b79e46440c1787dc21
+SHA256: 4f8a70a590556ce4079102322cf1e667083a81497d96fb76f4a0f59af8df99a9

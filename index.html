@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gers iPad Apps</title>
+<style>
+body { max-width: 620px; margin: 0 auto; padding: 40px 20px; font: 17px/1.5 -apple-system, "Helvetica Neue", "Segoe UI", sans-serif; color: #1d2530; background: #fff; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 32px 0 8px; }
+#address { font: bold 17px/1.5 Menlo, Consolas, monospace; word-wrap: break-word; }
+.small { font-size: 14px; color: #566070; }
+dt { font-weight: bold; margin-top: 14px; }
+dd { margin: 0; }
+</style>
+</head>
+<body>
+<h1>Gers iPad Apps</h1>
+<p>A Cydia source for jailbroken 32-bit iPads on iOS 8 or later.</p>
+<h2>Add it to Cydia</h2>
+<p>Open Cydia, then Sources, Edit, Add, and enter:</p>
+<p id="address">the address of this page</p>
+<h2>If Cydia cannot verify this source</h2>
+<p>iOS 8 lacks the certificate that GitHub uses. <a id="certificate" href="x1.pem">Download ISRG Root X1</a> on the iPad, tap Install, then add the source again. You only need to do this once.</p>
+<p class="small">It is the public root certificate of Let's Encrypt. Before you install it, More Details should show this SHA-256 fingerprint:<br>
+96 BC EC 06 26 49 76 F3 74 60 77 9A CF 28 C5 A7 CF E8 A3 C0 AA E1 1A 8F FC EE 05 C0 BD DF 08 C6</p>
+<h2>Apps</h2>
+<dl>
+<dt>iPad Remote</dt><dd>See and control the iPad from a Windows or Mac computer. Needs the iPad Remote app on the computer.</dd>
+<dt>Portable Mini Monitor</dt><dd>A desk display with a stream deck and notifications, and a second screen for your computer. Needs the Portable Mini Monitor app on the computer.</dd>
+<dt>Semester</dt><dd>Tracks subjects, syllabus progress, events and lists for each semester. Works offline.</dd>
+</dl>
+<script>
+var here = location.href.replace(/(index\.html)?([?#].*)?$/, '');
+document.getElementById('address').textContent = here;
+// jsDelivr mirrors this repository under a certificate that iOS 8 already trusts,
+// so the download is safe even before ISRG Root X1 is installed.
+var m = /^https?:\/\/([^.\/]+)\.github\.io\/([^\/]*)/.exec(here);
+if (m) document.getElementById('certificate').href = 'https://cdn.jsdelivr.net/gh/' + m[1] + '/' + (m[2] || m[1] + '.github.io') + '/x1.pem';
+</script>
+</body>
+</html>

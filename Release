@@ -1,0 +1,20 @@
+Origin: Gers
+Label: Gers iPad Apps
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Apps for the iPad mini on iOS 8
+MD5Sum:
+ 5260e179c74593dd4f5e04a792e60d68 1598 Packages
+ eccaed79859d183033087d5b9f39af6c 894 Packages.bz2
+ 013f5f369832000e344cc9347e590936 807 Packages.gz
+SHA1:
+ 1bd2d2149d81df39bc2368b2d86270bd4c580e98 1598 Packages
+ 01b772f6b01d687a6e3f4bcecb3328346fcd1420 894 Packages.bz2
+ b70614f9a9532b5cd7613069d2f4a3eeb2edc9ad 807 Packages.gz
+SHA256:
+ 49300d72d85fc1f1f3d74d74aaa1be66ae728d9d3dbfcc202e71f8f4740a7a03 1598 Packages
+ e78c945f004b23487ad820f2991cd1fa39d0356d02ee0b3c0f3166fe6e9dd713 894 Packages.bz2
+ 215f970407d72c9c505d862264b355b45336b50d7ad60cfc7466980e9c0e7b89 807 Packages.gz

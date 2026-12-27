@@ -1,0 +1,6 @@
+#!/bin/sh
+# Refresh the home screen so the icon appears.
+su -c /usr/bin/uicache mobile || true
+# Close a running copy so the next launch uses the new version.
+killall Monitor 2>/dev/null || true
+exit 0
