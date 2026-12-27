@@ -1,5 +1,5 @@
-// Shown only until the iPad first connects: the real settings come from Portable
-// Mini Monitor on the computer. This package is public, so keep personal dates out.
+// Shown only until the iPad first connects: the real settings come from
+// MiniDesk on the computer. This package is public, so keep personal dates out.
 var CONFIG = {
   clock24h: true,
   showClaude: true,

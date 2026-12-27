@@ -8,13 +8,13 @@ REPO="$(dirname "$TOOLS")"
 HOMEDIR="$(dirname "$REPO")"
 SEMESTER="$HOMEDIR/ipad-semester-tracker/cydia/semester.deb"
 REMOTE="$HOMEDIR/ipad-remote/desktop/cydia/ipad-remote.deb"
-MONITOR="$HOMEDIR/ipad-display/apps/build/PortableMiniMonitor.ipa"
+MONITOR="$HOMEDIR/ipad-display/apps/build/MiniDesk.ipa"
 LDID="$HOME/theos/toolchain/linux/iphone/bin/ldid"
 for f in "$SEMESTER" "$REMOTE" "$MONITOR" "$LDID"; do [ -f "$f" ] || { echo "Missing: $f"; exit 1; }; done
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
-# Portable Mini Monitor is built on the Mac as an .ipa. Repack it as a system app,
+# MiniDesk is built on the Mac as an .ipa. Repack it as a system app,
 # without the personal schedule that is bundled in the .ipa.
 P="$TOOLS/portable-mini-monitor"
 PKG="$WORK/monitor"

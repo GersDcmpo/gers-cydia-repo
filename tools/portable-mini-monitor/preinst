@@ -2,7 +2,7 @@
 # A copy installed from the .ipa has the same app ID. iOS cannot handle both.
 for app in /var/mobile/Containers/Bundle/Application/*/Monitor.app; do
     if [ -d "$app" ]; then
-        echo "Delete the Portable Mini Monitor app that is already on this iPad"
+        echo "Delete the MiniDesk or Portable Mini Monitor app that is already on this iPad"
         echo "(hold its icon, tap the X), then install this package again."
         exit 1
     fi

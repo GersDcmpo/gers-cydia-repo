@@ -1,6 +1,6 @@
 Package: com.gers.portableminimonitor
-Name: Portable Mini Monitor
-Version: 2.1
+Name: MiniDesk
+Version: 2.3
 Architecture: iphoneos-arm
 Description: Turns the iPad into a desk display with a stream deck and notifications, and a second screen for your computer.
 Maintainer: Gers
